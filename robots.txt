@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.abs2019ltd.co.nz/sitemap.xml

@@ -54,17 +54,6 @@
     }
 
 
-    // ---- Gmail compose links (built from split parts so Cloudflare can't obfuscate) ----
-    document.querySelectorAll("a[data-gmail]").forEach(function (a) {
-      var to = a.getAttribute("data-user") + "@" + a.getAttribute("data-domain");
-      a.href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(to) +
-        "&su=" + (a.getAttribute("data-su") || "") +
-        "&body=" + (a.getAttribute("data-body") || "");
-      a.target = "_blank";
-      a.rel = "noopener";
-      var label = a.querySelector("[data-email-text]");
-      if (label) label.textContent = to;
-    });
 
     // ---- Reveal on scroll ----
     var reveals = document.querySelectorAll(".reveal");
